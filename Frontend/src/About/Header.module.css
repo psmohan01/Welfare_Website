@@ -1,0 +1,465 @@
+.card {
+  width: 70%;
+  height: 800px;
+  margin-top: 10em;
+  margin-left: 280px;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%,rgba(239, 237, 255, 1) 100%);
+  border-radius: 100px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+   opacity: 1;
+  animation: fadeIn 4s ease forwards;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10em);
+  }
+  to {
+    opacity: 1;
+     transform: translateY(0em);
+  }
+}
+.introContent{
+  display: block;
+   width: 80%;
+   height:200px;
+   margin: 0 auto;
+   margin-top: 370px;
+}
+h1.title{
+  font-size: 70px;
+  margin-top: 10px;
+  text-align: center;
+}
+.para1{
+  text-align: center;
+  margin-top: 20px;
+}
+.fixedContentArea {
+   width: 100%;
+  height: 180px;   
+  display: flex;
+  align-items: flex-start;
+  margin-top: -19px;
+  text-decoration: none;
+  z-index: 1000;
+  
+}
+.cardContentBox p{
+  margin-top: 20px;
+  width: 300px;
+  padding: 20px;
+  background: white;
+  animation: fadeIn 0.3s ease-out;
+  border-radius: 50px;       
+  text-align: left; 
+  word-spacing: normal;    
+  letter-spacing: normal;     
+  margin-left: -10px; 
+}
+
+.fixedContentArea1 {
+   width: 100%;
+  height: 180px;  
+  display: flex;
+  align-items: flex-start;
+  margin-top: -19px;
+  margin-left: 301px;
+  z-index: 1000;
+  
+}
+.cardContentBox1 p{
+  position: relative;
+  margin-top: -141px;
+  margin-left: -10px;
+  width: 17em;
+  max-width: auto;
+  padding: 20px;
+  background: white;
+  text-align: left;      
+  align-items: center;   
+  word-spacing: normal;     
+  letter-spacing: normal;
+  animation: fadeIn 0.3s ease-out;
+  border-radius: 50px;
+
+}
+.fixedContentArea2 {
+   width: 100%;
+  height: 180px;     
+  display: flex;
+  align-items: flex-start;
+  margin-top: -18px;
+  margin-left: 301px;
+  z-index: 1000;
+  
+}
+.cardContentBox2 p{
+  position: relative;
+  margin-top: -303px;
+  margin-left: 307px;
+  width: 17em;
+  max-width: auto;
+  padding: 20px;
+  background: white;
+  text-align: left;  
+  word-spacing: normal;     
+  letter-spacing: normal;
+  animation: fadeIn 0.3s ease-out;
+  border-radius: 50px;
+  margin-left: 300px;
+
+}
+
+.fixedContentArea3 {
+  width: 100%;
+  height: 180px;    
+  display: flex;
+  align-items: flex-start;
+  margin-top: -8px;
+  margin-left: 301px;
+  z-index: 1000;
+  
+}
+.cardContentBox3 p{
+  position: relative;
+  margin-top: -475px;
+  margin-left: 610px;
+  width: 17em;
+  max-width: auto;
+  padding: 20px;
+  background: white;
+  text-align: left;         
+  word-spacing: normal;     
+  letter-spacing: normal;
+  animation: fadeIn 0.3s ease-out;
+  border-radius: 50px;
+
+}
+.cardlayout {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: -50px;
+  gap: 15px;
+}
+.card1 {
+  width: 95%;
+  height: 500px;
+  margin-top: 70px;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 21px;
+  display: block;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  border-radius: 50px;
+  padding: 70px;
+  padding-top: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeSlideUp 0.8s ease forwards;
+  opacity: 0;
+}
+.card2 {
+  width: 95%;
+  height: 500px;
+  margin-top: 70px;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 21px;
+  display: block;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  border-radius: 50px;
+  padding: 70px;
+  padding-top: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeSlideUp 0.8s ease forwards;
+  opacity: 0;
+}
+.card3 {
+  width: 95%;
+  height: 150px;
+  margin-top: 70px;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-size: 21px;
+  display: block;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  border-radius: 50px;
+  padding: 70px;
+  padding-top: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeSlideUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+.card4, .card5, .card6, .card7 {
+  width:20em;
+  height: 65px;
+  font-size: 18px;
+  background-color: rgb(28, 5, 130) ;
+  color: white;
+  border-radius: 20px;
+  padding-top: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  margin: 10px 0;     
+
+}
+.card4:hover,
+.card5:hover,
+.card6:hover,
+.card7:hover {
+ transform: translateY(-2px);
+  border-radius: 90px;
+  box-shadow: 0 5px 15px rgba(106, 17, 203, 0.3);
+  color: white;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0;  }
+  to { opacity: 1; }
+}
+
+
+.card4, .card5, .card6, .card7{
+  transition: all 0.15s ease;
+  transform: scale(1);
+
+}
+
+.card4:active,
+.card5:active,
+.card6:active,
+.card7:active {
+  transform: scale(0.92);
+  background-color: rgba(0, 0, 0, 0.07); 
+}
+.lcard {
+  width: 75%;
+  height: 450px;
+  margin-top: 60px;
+  margin-left: 240px;
+ /*  border-radius: 30px;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%,rgba(239, 237, 255, 1) 100%);*/
+  padding: 30px; 
+  animation: apper ease-in ;
+  animation-timeline: view();
+  animation-range: entry  4%;
+  
+}
+
+@keyframes apper {
+  from { opacity: 0; scale: 0; }
+  to { opacity: 1; scale: 1; }
+}
+.fcard{
+  width: 100%;
+  height: 400px;
+  margin-top: 10px;
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%,rgba(239, 237, 255, 1) 100%);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+
+.cardTitle {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cardText {
+    margin-top: 50px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.cardBtn1 {
+  width: 25%;
+  height: 50px;
+  text-align: center;
+  margin-left: 10rem;
+  margin-top: 40px;
+  border: none;
+  border-radius: 10px;
+ background-color: rgb(28, 5, 130) ;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+  font-size: 20px;
+}
+
+.cardBtn1:hover {
+  transform: translateY(-2px);
+  border-radius: 40px;
+  box-shadow: 0 5px 15px rgba(106, 17, 203, 0.3);
+}
+
+.cardBtn2 {
+  width: 25%;
+   height: 50px;
+   text-align: center;
+   margin-left: 10px;
+   border-radius: 10px;
+  border: none;
+  background-color: rgb(28, 5, 130) ;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+   font-size: 20px;
+  transition: 0.2s ease;
+}
+
+.cardBtn2:hover {
+transform: translateY(-2px);
+  border-radius: 40px;
+  box-shadow: 0 5px 15px rgba(106, 17, 203, 0.3);
+}
+
+.cardBtn3 {
+  width: 25%;
+   height: 50px;
+   margin-left: 10px;
+   border-radius: 10px;
+   text-align: center;
+  border: none;
+  background-color: rgb(28, 5, 130) ;
+  color: white;
+  cursor: pointer;
+   font-size: 20px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.cardBtn3:hover {
+ transform: translateY(-2px);
+  border-radius: 40px;
+  box-shadow: 0 5px 15px rgba(106, 17, 203, 0.3);
+}
+p{
+    margin-bottom: 1em;
+    font-size: 18px;
+    font-family: "Sathoshi" sans-serif;
+    text-align: justify;
+}
+.intro { 
+  width: 80%;
+  height: 40em;
+  display: flex;
+  justify-content: center;
+  align-items: center;      
+  background: radial-gradient(circle at center,
+    rgba(252, 235, 239, 1) 0%,
+    rgba(239, 237, 255, 1) 100%);
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  margin:auto;
+  border-radius: 100px;
+  text-align: center;
+  margin-top: 7em;
+  padding: 20px;
+  padding-top: 50px;
+  margin-bottom: -200px;
+  animation: fadein1 .5s ease-in forwards;
+  position: relative;
+}
+@keyframes fadein1{
+  from{
+    opacity: 0;
+    scale: 0;
+    margin-top: -10%;
+  }
+}
+p.para2{
+  font-size: 1.2em;
+  word-spacing: .1em;
+  line-height: 1.2em;
+  margin: 0 auto;
+  height: 200px;
+  margin-bottom: 3rem;
+  margin-top: 80px;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.5s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+p.para3{
+  font-size: 1.2em;
+  word-spacing: .1em;
+  line-height: 1.2em;
+  margin: 0 auto;
+  height: 200px;
+  margin-bottom: 3rem;
+  margin-top: -100px;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.5s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.cardBtn1, .cardBtn2, .cardBtn3{
+  transition: all 0.15s ease;
+  transform: scale(1);
+
+}
+
+.cardBtn1:active,
+.cardBtn2:active,
+.cardBtn3:active {
+  transform: scale(0.92);
+  background-color: rgba(0, 0, 0, 0.07); 
+}
+
+.fadeSlide {
+  animation: fadeSlideUp 0.8s ease forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+

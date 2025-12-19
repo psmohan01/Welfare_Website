@@ -1,0 +1,109 @@
+/* *{
+     font-family: "Satoshi", sans-serif;
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     
+} */
+.intro { 
+  max-width: 80%;
+  height: 45em;
+  display: flex;
+  justify-content: center;
+    /* vertically center */
+  background: radial-gradient(circle at center,
+    rgba(252, 235, 239, 1) 0%,
+    rgba(239, 237, 255, 1) 100%);
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  margin:0 auto;
+  border-radius: 100px;
+  padding: 7em 0 0 0;
+  opacity: 0;
+  animation: fadeIn1 .5s ease-in forwards;
+
+
+}
+@keyframes fadeIn1{
+    from {
+    opacity: 0;
+    transform: translateY(-12px);
+
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    
+  }
+  }
+
+h1.title{
+
+  font-size: 57px;
+  letter-spacing: .1rem;
+  max-width: 65rem;
+  text-align: center;
+  display: flex;
+  margin-bottom: 2rem;
+    opacity: 0;
+  animation: fadeIn2  0.5s ease-in forwards;
+}
+.para1{
+  text-align: center;
+  font-size: 1.2em;
+  word-spacing: .1em;
+  line-height: 1.2em;
+  max-width: 45em;
+  height: 5em;
+  margin: 0 auto;
+   opacity: 0;
+  animation: fadeIn2 1.5s ease-in forwards;
+}
+
+@keyframes fadeIn2{
+    from {
+    opacity: 0;
+  
+
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+   
+  }
+}
+
+.introContent{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.introContent button{
+  border: none;
+  background-color:  rgb(28, 5, 130);
+  color: white;
+  cursor: pointer;
+  padding: 1.5rem;
+  font-weight: bolder;
+  border-radius: 100px;
+  max-width: 120px;
+   animation: fadeIn2 2s ease-in forwards;
+}
+
+.introContent button:hover{
+    scale: .9;
+}
+
+ /* @media (max-width: 768px) {
+  .style.nav {
+    font-size: 26px;
+  }
+}
+
+
+ @media (max-width: 480px) {
+   .style.nav {
+    font-size: 22px;
+    padding: 8px;
+  }
+}   */

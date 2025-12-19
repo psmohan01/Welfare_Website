@@ -1,0 +1,203 @@
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero {
+  height: 800px;
+  width: 80%;
+  margin:auto;
+  padding: 20px 4%;
+  border-radius: 100px 100px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+  background: radial-gradient(circle at center,
+    rgba(252, 235, 239, 1) 0%,
+    rgba(239, 237, 255, 1) 100%);
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+}
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.hero-image img {
+  width: 500px;
+}
+
+/* ================================
+   BASE ANIMATIONS
+================================ */
+.reveal,
+.fade-up,
+.slide-left,
+.slide-right,
+.zoom-fade,
+.blur-reveal {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+}
+
+/* Fade Up */
+.fade-up {
+  transform: translateY(40px);
+}
+.fade-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slide Left */
+.slide-left {
+  transform: translateX(-40px);
+}
+.slide-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Slide Right */
+.slide-right {
+  transform: translateX(40px);
+}
+.slide-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Zoom Fade */
+.zoom-fade {
+  transform: scale(0.8);
+}
+.zoom-fade.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Blur Reveal */
+.blur-reveal {
+  filter: blur(10px);
+  transform: translateY(20px);
+}
+.blur-reveal.active {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+/* ================================
+   LOOKING FOR SECTION
+================================ */
+.looking-for {
+  width: 70%;
+  height: 650px;
+  margin: -80px auto 0;
+  padding: 70px 20px 0 0;
+  text-align: center;
+  position: sticky;
+  display: block; 
+  border-radius: 100px;
+  border: 1px solid #fff;
+  background-color: rgba(252, 235, 239, 1);
+}
+
+.looking-for h2 {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.looking-for p {
+  margin-top: 10px;
+  font-size: 16px;
+  text-align: center;
+  color: #333;
+  line-height: 1.6;
+}
+
+.options {
+  padding: 50px 0 0 4%;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  
+}
+.left-card, .right-card {
+  width: 40%;
+  border: 1px solid #d5d5d5;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  background: radial-gradient(circle at center, rgba(252, 235, 239, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  border-radius: 25px;
+  padding: 30px;
+  
+}
+
+.btn {
+  border: none;
+  display: block;
+  background-color: rgb(28, 5, 130) ;
+  width: 35%;
+  margin:0 auto;
+  padding: 1.5em;
+  border-radius: 100px;
+  align-items: center;
+  text-align: center;
+  font-weight: 700;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.inputs
+{
+  width: 80%;
+  margin: 5em auto;
+  height: 20em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+.address{
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.input{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 25%;
+  gap: 2em;
+}
+.input input{
+  height: 3em;
+}
+.input textarea{
+  height: 5em;
+}
+.input button{
+  border: none;
+  width: 40%;
+    border-radius: 100px;
+    padding: 1em;
+    background-color: rgb(28, 5, 130) ;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 20px;
+    
+}
+

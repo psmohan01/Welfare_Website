@@ -1,0 +1,206 @@
+@media (min-width: 1200px) {
+    /* All large screens (1200px up to 1920px and higher) use SAME styles */
+
+/* *{
+     font-family: "Satoshi", sans-serif;
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     
+
+} */
+p{
+  color: hsl(0, 0%, 4%);
+}
+.outerContainer{
+    
+    position: fixed;
+    overflow: hidden;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 70px;
+    justify-content: center;
+    display: flex;
+    opacity: 0;
+    animation: fadeIn1 1s ease-in forwards;
+    background: linear-gradient(180deg,
+    rgb(255, 255, 255) 0%,
+    rgba(255, 255, 255, 0) 100%);
+    
+  }
+  .innerContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 46.6%;
+    width: 80%;
+  }
+  @keyframes fadeIn1{
+    from {
+    opacity: 0;
+    transform: translateY(-12px);
+
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    
+  }
+  }
+  .name{
+    font-family: "Wix Madefor Display", sans-serif;
+    
+    display: flex;
+    align-items: center;
+}
+
+.pro{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 10px;
+
+
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    font-weight: bold;
+    align-items: center;
+   
+    
+}
+.contactNav {
+  border: none;
+  background-color: rgb(28, 5, 130);
+  color: white;
+  padding: 0.8rem;
+  border-radius: 100px;
+  font-size: .9em;
+  cursor: pointer;
+  align-items: center;
+  
+}
+.nav a{
+  text-decoration: none;
+  color: black;
+  
+}
+
+.nav button{
+  border: none;
+  border-radius: 100px;
+  padding: 1.5em;
+  background-color: rgb(28, 5, 130) ;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.nav button:hover{
+   transform: scale(0.90)  ;
+}
+/* .contactNav
+{
+  
+  background: hsla(197, 100%, 50%, 0.548);
+  display: inline-block;
+  border-radius: 10px;
+} */
+.logo{
+    width: 50px;
+}
+.intro { 
+  max-width: 80%;
+  height: 45em;
+  display: flex;
+  justify-content: center;
+    /* vertically center */
+  background: radial-gradient(circle at center,
+    rgba(252, 235, 239, 1) 0%,
+    rgba(239, 237, 255, 1) 100%);
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  margin:0 auto;
+  border-radius: 100px;
+  text-align: center;
+  margin-top: 8em;
+  padding: 7em 0 0 0;
+  opacity: 0;
+  animation: fadeIn1 .5s ease-in forwards;
+
+
+}
+
+h1.title{
+
+  font-size: 57px;
+  letter-spacing: .1rem;
+  max-width: 65rem;
+  text-align: center;
+  display: flex;
+  margin-bottom: 2rem;
+   opacity: 0;
+  animation: fadeIn2  0.5s ease-in forwards;
+}
+.para1{
+  font-size: 1.2em;
+  word-spacing: .1em;
+  line-height: 1.2em;
+  max-width: 45em;
+  height: 5em;
+  margin: 0 auto;
+   opacity: 0;
+  animation: fadeIn2 1.5s ease-in forwards;
+}
+@keyframes fadeIn2{
+    from {
+    opacity: 0;
+  
+
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+   
+  }
+}
+
+.introContent{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.introContent button{
+  border: none;
+  background-color:  rgb(28, 5, 130);
+  color: white;
+  cursor: pointer;
+  padding: 1.5rem;
+  font-weight: bolder;
+  border-radius: 100px;
+  max-width: 120px;
+   animation: fadeIn2 2s ease-in forwards;
+}
+
+.introContent button:hover{
+  transform: scale(0.97);
+ 
+}
+
+
+ /* @media (max-width: 768px) {
+  .style.nav {
+    font-size: 26px;
+  }
+}
+
+
+ @media (max-width: 480px) {
+   .style.nav {
+    font-size: 22px;
+    padding: 8px;
+  }
+}   */
+}
